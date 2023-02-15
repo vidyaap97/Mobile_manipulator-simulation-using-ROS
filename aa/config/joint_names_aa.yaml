@@ -1,0 +1,1 @@
+controller_joint_names: ['', 'wheel1_joint', 'wheel2_joint', 'wheel3_joint', 'wheel4_joint', 'l1_joint', 'l2_joint', 'l3_joint', 'gripper_joint', 'g1_joint', 'g2_joint', ]
