@@ -1,0 +1,11 @@
+controller_list:
+  - name: fake_arm_controller
+    joints:
+      - l1_joint
+      - l2_joint
+      - l3_joint
+  - name: fake_gripper_controller
+    joints:
+      - gripper_joint
+      - g1_joint
+      - g2_joint

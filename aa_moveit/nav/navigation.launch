@@ -1,0 +1,10 @@
+<launch>
+
+  <!-- AMCL -->
+  <include file="$(find aa_moveit)/nav/amcl/robot_amcl.launch">
+  </include>
+
+<!-- AMCL -->
+  <include file="$(find aa_moveit)/nav/move_base/robot_move_base.launch">
+  </include>
+</launch>
